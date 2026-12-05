@@ -3,7 +3,7 @@
 **Candidate Name:** Renuka Devi  
 **Institution & Roll Identifier:** Vellore Institute of Technology | 23BCE8150  
 **GitHub Repository Link:** https://github.com/Renuka-798/Yubi  
-**Target Commit Hash:** [ADD YOUR GIT COMMIT SHA HERE]
+**Target Commit Hash:** 0f2853474bc4fbdf8762f3e46be30725110bc5c6
 
 ## 1. Problem Definition
 
